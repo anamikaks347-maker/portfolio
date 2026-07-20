@@ -1,0 +1,68 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(18, 28, 62);
+}
+.hero{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+  .profile-img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+};
+
+.hero h1{
+    color: white;
+}
+.hero p{
+    color: #b4cde3;
+}
+.education{
+
+}
+
+.form-control{
+    background:#111827;
+    color:white;
+    border:1px solid #444;
+}
+
+.form-control::placeholder{
+    color:#bbb;
+}
+
+.form-control:focus{
+    background:#111827;
+    color:white;
+    border-color:#6f42c1;
+    box-shadow:none;
+}
+
+.btn-primary{
+    background:#6f42c1;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#5a32a3;
+}
+html {
+    scroll-behavior: smooth;
+}
+.card{
+    transition: all .3s ease;
+    border-radius: 15px;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(13,110,253,.5);
+}
